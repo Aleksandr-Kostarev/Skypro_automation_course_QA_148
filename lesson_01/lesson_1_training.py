@@ -20,7 +20,6 @@ print('Ваш любимчик - ' + pet_name)
 
 
 def print_python():
-
     print('Учи Python!')
 
 
